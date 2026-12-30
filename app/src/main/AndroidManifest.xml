@@ -60,6 +60,7 @@
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:networkSecurityConfig="@xml/network_security_config"
         android:usesCleartextTraffic="false"
+        android:localeConfig="@xml/locales_config"
         android:extractNativeLibs="true"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher"
@@ -366,7 +367,7 @@
              showing Install, so non-.nx files are refused honestly. -->
         <activity android:name=".NxInstallActivity"
             android:exported="true"
-            android:label="Install NexPlayer module">
+            android:label="@string/nx_install_label">
             <!-- content://.../vault-1.0.3.nx with any assigned MIME -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
