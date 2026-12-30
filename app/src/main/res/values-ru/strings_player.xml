@@ -6,8 +6,8 @@
     <string name="player_back_seconds">Назад на %1$d с</string>
     <string name="player_forward_seconds">Вперёд на %1$d с</string>
     <string name="player_play_pause">Воспроизведение или пауза</string>
-    <string name="player_unlock_controls">Разблокировать управление</string>
-    <string name="player_lock_controls">Заблокировать управление</string>
+    <string name="player_unlock_controls">Разблокировать экран</string>
+    <string name="player_lock_controls">Заблокировать экран</string>
     <string name="player_aspect_ratio">Соотношение сторон</string>
     <string name="player_aspect_fit">Вписать</string>
     <string name="player_aspect_fill">Заполнить</string>
@@ -27,7 +27,7 @@
     <string name="player_cancel">Отмена</string>
     <string name="player_ok">ОК</string>
     <string name="player_video_information">Сведения о видео</string>
-    <string name="player_repeat_mode">Режим повтора: %1$s</string>
+    <string name="player_repeat_mode">Повтор: %1$s</string>
     <string name="player_repeat_one">Повтор одного</string>
     <string name="player_repeat_off">Повтор выкл.</string>
     <string name="player_off">Выкл.</string>
@@ -47,11 +47,11 @@
     <string name="player_track_selected_desc">%1$s, выбрано</string>
     <string name="player_error_engine">Не удалось запустить движок VLC: %1$s</string>
     <string name="player_error_unknown">неизвестная ошибка</string>
-    <string name="player_error_playback">Ошибка воспроизведения — возможно, файлу нужен другой декодер</string>
+    <string name="player_error_playback">Ошибка воспроизведения — возможно, этому файлу нужен другой декодер</string>
     <string name="player_error_no_video">Нет видео для воспроизведения</string>
-    <string name="player_error_list_tracks">Не удалось получить список дорожек</string>
+    <string name="player_error_list_tracks">Не удалось загрузить список дорожек</string>
     <string name="player_tracks_audio">АУДИО</string>
     <string name="player_tracks_subtitles">СУБТИТРЫ</string>
-    <string name="player_tracks_audio_note">Ваш выбор сохранится для следующих серий в этой папке.</string>
-    <string name="player_tracks_subtitles_note">Запоминается отдельно для файла и для папки.</string>
+    <string name="player_tracks_audio_note">Выбор автоматически применится к следующим сериям в этой папке.</string>
+    <string name="player_tracks_subtitles_note">Запоминается для файла и для всей папки.</string>
 </resources>

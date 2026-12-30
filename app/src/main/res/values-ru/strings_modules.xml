@@ -8,5 +8,5 @@
     <string name="modules_empty">Модули не установлены.\nНажмите «Установить модуль», чтобы добавить файл .nx.</string>
     <string name="module_add">Установить модуль</string>
     <string name="module_add_desc">Установить модуль из файла .nx</string>
-    <string name="module_visit_repo">Открыть репозиторий</string>
+    <string name="module_visit_repo">Репозиторий</string>
 </resources>

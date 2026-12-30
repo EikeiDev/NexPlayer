@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="profile_running">Профиль «%1$s»</string>
-    <string name="profile_end_desc">Завершить этот профиль</string>
-    <string name="profile_end_title">Завершить этот профиль?</string>
-    <string name="profile_end_button">Завершить</string>
-    <string name="profile_use_pin">Использовать PIN</string>
+    <string name="profile_end_desc">Выйти из профиля</string>
+    <string name="profile_end_title">Выйти из профиля?</string>
+    <string name="profile_end_button">Выйти</string>
+    <string name="profile_use_pin">Ввести PIN</string>
     <string name="profile_pin_new">Придумайте PIN-код</string>
-    <string name="profile_pin_repeat">Введите PIN-код ещё раз</string>
+    <string name="profile_pin_repeat">Повторите PIN-код</string>
     <string name="profile_pin_current">Текущий PIN-код</string>
     <string name="profile_pin_hint">От %1$d до %2$d цифр</string>
-    <string name="profile_pin_warning">Не забудьте его. Если профиль активен и PIN потерян, единственный выход — очистить данные NexPlayer. Это также удалит файлы в Хранилище (Vault).</string>
+    <string name="profile_pin_warning">Не забудьте PIN-код. Если профиль активен и PIN утерян, выйти можно только полным сбросом данных NexPlayer — это также удалит файлы в Vault.</string>
     <string name="profile_pin_wrong">Неверный PIN-код</string>
     <string name="profile_pin_failed">Не удалось сохранить PIN-код</string>
     <string name="profile_next">Далее</string>
